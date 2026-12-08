@@ -1,7 +1,7 @@
 /* Una nota musical pequeña en la esquina superior izquierda. */
 #tierra-boda .top-note-row{width:min(var(--content),calc(100% - var(--gutter)*2));margin:18px auto 10px;display:flex;align-items:center;gap:32px}
 #tierra-boda .top-note-row .tb-nav{width:auto;flex:1;margin:0;min-width:0;padding:14px 0;gap:24px}
-#tierra-boda .music-section{flex:0 0 248px;min-width:0;transform:rotate(-5deg);position:relative}
+#tierra-boda .music-section{flex:0 0 300px;max-width:100%;min-width:0;transform:rotate(-5deg);position:relative}
 #tierra-boda .music-section h2,#tierra-boda .music-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #tierra-boda .music-paper{position:relative;display:grid;grid-template-columns:53px minmax(0,1fr) 44px;align-items:center;gap:10px;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:2% 1% 1.5% 1%;text-align:left;box-shadow:1px 3px 5px #0000000c}
 #tierra-boda .music-paper:after{content:'';position:absolute;inset:3px -3px -3px 3px;border:1px solid var(--line);border-radius:1% 2% 1% 1.5%;opacity:.4;pointer-events:none}
@@ -19,4 +19,6 @@
 #tierra-boda .music-toggle[aria-pressed="true"] .music-button-icon:before{width:11px;height:14px;border:0;border-inline:3px solid currentColor;margin-left:0}
 #tierra-boda .music-toggle:disabled{opacity:.6}
 @media(max-width:1000px){#tierra-boda .top-note-row{gap:24px;flex-wrap:wrap}#tierra-boda .top-note-row .tb-nav{flex-basis:100%;padding-top:10px}}
-@media(max-width:700px){#tierra-boda .top-note-row{margin-top:20px;gap:14px}#tierra-boda .music-section{flex-basis:230px}#tierra-boda .music-paper{grid-template-columns:47px minmax(0,1fr) 44px;gap:8px;padding:10px}#tierra-boda .music-record{width:46px;height:46px}#tierra-boda .music-record:before{inset:11px}#tierra-boda .top-note-row .tb-nav{gap:18px}}
+@media(max-width:700px){#tierra-boda .top-note-row{margin-top:20px;gap:14px}#tierra-boda .music-section{flex-basis:min(300px,100%)}#tierra-boda .music-paper{grid-template-columns:47px minmax(0,1fr) 44px;gap:8px;padding:10px}#tierra-boda .music-record{width:46px;height:46px}#tierra-boda .music-record:before{inset:11px}#tierra-boda .top-note-row .tb-nav{gap:18px}}
+
+#tierra-boda .music-copy .music-track,#tierra-boda .music-copy .music-artist{white-space:nowrap}
