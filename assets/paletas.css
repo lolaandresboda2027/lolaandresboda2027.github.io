@@ -1,0 +1,20 @@
+/* Tres alternativas cromáticas sobre la misma composición y tipografía. */
+html[data-paleta="oliva"]{--variant-accent:#6e7d21;--variant-soft:#f0f2e7;--variant-line:#b8c08d;--variant-filter:brightness(0) saturate(100%) invert(43%) sepia(57%) saturate(534%) hue-rotate(30deg) brightness(92%) contrast(91%)}
+html[data-paleta="tomate"]{--variant-accent:#c83d2d;--variant-soft:#fff0eb;--variant-line:#e8a393;--variant-filter:brightness(0) saturate(100%) invert(31%) sepia(69%) saturate(1800%) hue-rotate(344deg) brightness(86%) contrast(92%)}
+html[data-paleta="cobalto"]{--variant-accent:#2946ee;--variant-soft:#eef1ff;--variant-line:#a5aff1;--variant-filter:brightness(0) saturate(100%) invert(27%) sepia(93%) saturate(3600%) hue-rotate(230deg) brightness(95%) contrast(94%)}
+html[data-paleta] body{background:#fff}
+html[data-paleta] #tierra-boda{--paper:#fff;--sand:var(--variant-soft);--ink:#292929;--accent:var(--variant-accent);--muted:#575757;--line:var(--variant-line);background-color:var(--paper);background-image:repeating-linear-gradient(1deg,transparent 0 10px,var(--line) 10px 12px,transparent 12px 24px,var(--sand) 24px 27px,transparent 27px 38px),repeating-linear-gradient(-1deg,transparent 0 10px,var(--line) 10px 12px,transparent 12px 24px,var(--sand) 24px 27px,transparent 27px 38px)}
+html[data-paleta] #tierra-boda .paper-stripes{background:repeating-linear-gradient(91deg,transparent 0 10px,var(--line) 10px 12px,transparent 12px 24px,var(--sand) 24px 27px,transparent 27px 38px)}
+html[data-paleta] .skip-link{background:#fff;color:#292929}
+html[data-paleta] :focus-visible{outline-color:var(--variant-accent)}
+html[data-paleta] #tierra-boda input,html[data-paleta] #tierra-boda select,html[data-paleta] #tierra-boda textarea{border-bottom-color:var(--line)}
+html[data-paleta] #tierra-boda .photo-paper:after{border-color:var(--line)}
+html[data-paleta] #tierra-boda .memory-polaroid{box-shadow:3px 7px 14px #00000018}
+html[data-paleta] #tierra-boda .natural-photo img,html[data-paleta] #tierra-boda .candid-photo img{filter:none;mix-blend-mode:normal}
+html[data-paleta="cobalto"] #tierra-boda .natural-photo img,html[data-paleta="cobalto"] #tierra-boda .candid-photo img{filter:grayscale(1) contrast(1.02)}
+html[data-paleta] #tierra-boda .intro-vignettes img,html[data-paleta] #tierra-boda .couple-avatars,html[data-paleta] #tierra-boda .venue-sketch.venue-doodle,html[data-paleta] #tierra-boda .venue-map img,html[data-paleta] #tierra-boda .travel-doodle,html[data-paleta] #tierra-boda .envelope-doodle{filter:var(--variant-filter)}
+html[data-paleta] #tierra-boda .intro-flourish,html[data-paleta] #tierra-boda .divider-ornament,html[data-paleta] #tierra-boda .memory-heading:after,html[data-paleta] #tierra-boda .memory-polaroid:nth-child(3):after,html[data-paleta] #tierra-boda #tb-dia>h2:after,html[data-paleta] #tierra-boda .travel-photo-group:after,html[data-paleta] #tierra-boda .tb-rsvp:before,html[data-paleta] #tierra-boda .tb-gift h2:before{filter:var(--variant-filter)}
+
+/* Los mapas conservan los halos claros de sus rótulos para seguir siendo legibles. */
+html[data-paleta] #tierra-boda .venue-map img{filter:grayscale(1)}
+

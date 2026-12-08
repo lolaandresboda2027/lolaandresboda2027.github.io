@@ -1,0 +1,73 @@
+/* Ajustes de acabado comunes a todas las alternativas de color. */
+/* Álbum compacto solo en la alternativa oliva para pantallas pequeñas. */
+@media(max-width:900px){
+ html[data-paleta="oliva"] #tierra-boda .memory-pile{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 4px;max-width:480px;padding:24px 10px 32px}
+ html[data-paleta="oliva"] #tierra-boda .memory-polaroid:nth-child(n){grid-column:auto!important;width:100%;margin:0;padding:7px 7px 10px;transform:rotate(-4deg);z-index:1}
+ html[data-paleta="oliva"] #tierra-boda .memory-polaroid:nth-child(even){transform:translateY(12px) rotate(4deg)}
+ html[data-paleta="oliva"] #tierra-boda .memory-polaroid:nth-child(5){grid-column:1/-1!important;width:calc((100% - 4px)/2);justify-self:center;transform:rotate(-3deg)}
+ html[data-paleta="oliva"] #tierra-boda .memory-polaroid:nth-child(n) figcaption{font-size:20px;line-height:1.2;padding-inline:2px;min-height:100px;margin-top:8px}
+}
+#tierra-boda .tb-section{padding-block:24px 32px}
+#tierra-boda .paper-divider{margin-block:32px;height:24px;gap:20px}
+#tierra-boda .paper-divider:before,#tierra-boda .paper-divider:after{opacity:.8}
+#tierra-boda .divider-ornament{flex-basis:56px;height:26px}
+#tierra-boda .photo-paper:before{border-radius:1% 1.5% 1% 1.8%}
+#tierra-boda .photo-paper:after{opacity:.55}
+#tierra-boda .photo-composition:after{border-radius:1% 1.5% 1% 1.8%}
+#tierra-boda .memory-polaroid{border-radius:1px 2px 1px 2px;box-shadow:2px 5px 10px #493c301a}
+#tierra-boda .memory-heading{margin-bottom:22px}
+#tierra-boda .memory-heading p{margin-bottom:0}
+#tierra-boda .memory-heading:after{bottom:-9px}
+#tierra-boda .memory-polaroid:nth-child(3):after{right:-13px;top:-24px;width:38px;height:38px}
+#tierra-boda .venue-panel{row-gap:24px}
+#tierra-boda .venue-copy p:last-of-type{margin-bottom:8px}
+#tierra-boda .venue-map figcaption{font-size:14px;line-height:1.5;margin-top:12px}
+#tierra-boda .travel-copy>p:not(.tb-label){max-width:56ch}
+#tierra-boda .tb-rsvp>p{max-width:65ch}
+#tierra-boda .tb-rsvp:before{top:12px;right:192px;width:52px;height:48px}
+#tierra-boda .tb-faq{margin-bottom:0}
+#tierra-boda .tb-gift{padding-block:20px 32px}
+#tierra-boda .tb-gift>p{max-width:65ch;margin-inline:auto}
+#tierra-boda .tb-gift h2:before{width:66px;height:66px;margin-bottom:16px}
+#tierra-boda a.tb-link:hover{text-decoration:underline;text-underline-offset:5px}
+#tierra-boda button:hover{filter:brightness(.94)}
+@media(min-width:901px){
+ #tierra-boda .memory-pile{padding-bottom:58px}
+ #tierra-boda .memory-polaroid:nth-child(n) figcaption{font-size:21px;min-height:126px}
+}
+@media(max-width:900px){
+ #tierra-boda .memory-polaroid:nth-child(n) figcaption{padding-inline:12px;min-height:100px;font-size:23px}
+}
+@media(max-width:700px){
+ #tierra-boda .tb-section{padding-block:20px 24px}
+ #tierra-boda .paper-divider{margin-block:26px;height:22px;gap:14px}
+ #tierra-boda .memory-section{padding-bottom:20px}
+ #tierra-boda .memory-pile{padding-bottom:28px}
+ #tierra-boda #tb-dia>h2{padding-right:52px}
+ #tierra-boda #tb-dia>h2:after{width:38px;height:38px;top:-3px;right:4px}
+ #tierra-boda .venue-panel,#tierra-boda .venue-panel:first-child{padding:26px 22px;gap:22px}
+ #tierra-boda .venue-copy h3{margin-bottom:12px}
+ #tierra-boda .venue-map{max-width:360px}
+ #tierra-boda .venue-map figcaption{margin-top:10px}
+ #tierra-boda .tb-travel{padding:30px 22px}
+ #tierra-boda .travel-photo-group:after{right:136px;bottom:-4px;width:48px;height:42px}
+ #tierra-boda .dance-interlude{gap:24px;margin-block:24px 32px}
+ #tierra-boda .tb-rsvp{padding-top:18px}
+ #tierra-boda .tb-rsvp h2{font-size:36px;max-width:calc(100% - 95px)}
+ #tierra-boda .tb-rsvp .envelope-doodle{position:absolute;float:none;right:0;top:13px;width:86px;height:86px;margin:0}
+ #tierra-boda .tb-rsvp:before{right:56px;top:-9px;width:32px;height:30px}
+ #tierra-boda .tb-rsvp>p{clear:both;margin-top:20px;margin-bottom:26px}
+ #tierra-boda form{gap:24px}
+ #tierra-boda label{line-height:1.5}
+ #tierra-boda .tb-faq{padding:26px 22px}
+ #tierra-boda .tb-faq details{padding-block:12px}
+ #tierra-boda summary{line-height:1.5}
+ #tierra-boda .tb-gift{padding-block:16px 26px}
+ #tierra-boda .tb-gift h2:before{width:58px;height:58px}
+}
+@media(max-width:360px){
+ #tierra-boda .tb-rsvp h2{font-size:33px;max-width:calc(100% - 78px)}
+ #tierra-boda .tb-rsvp .envelope-doodle{width:72px;height:76px}
+ #tierra-boda .tb-rsvp:before{right:48px;width:28px;height:26px}
+ #tierra-boda .venue-panel,#tierra-boda .venue-panel:first-child{padding-inline:18px}
+}
