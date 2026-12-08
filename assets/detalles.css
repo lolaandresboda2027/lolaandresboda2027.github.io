@@ -1,0 +1,24 @@
+/* Punteado tenue sobre el papel blanco; se conservan las franjas laterales. */
+html[data-paleta] #tierra-boda{
+ --stripe-width:21px;
+ background-image:
+  repeating-linear-gradient(1deg,transparent 0 10px,var(--line) 10px 12px,transparent 12px 24px,var(--sand) 24px 27px,transparent 27px 38px),
+  repeating-linear-gradient(-1deg,transparent 0 10px,var(--line) 10px 12px,transparent 12px 24px,var(--sand) 24px 27px,transparent 27px 38px),
+  radial-gradient(circle,color-mix(in srgb,var(--accent) 18%,transparent) 1px,transparent 1.25px);
+ background-size:var(--stripe-width) 100%,var(--stripe-width) 100%,28px 28px;
+ background-position:left top,right top,14px 14px;
+ background-repeat:no-repeat,no-repeat,repeat;
+}
+/* Los ejemplos se distinguen de las preguntas y de las respuestas escritas. */
+#tierra-boda form label{font-weight:500}
+#tierra-boda form input,#tierra-boda form select,#tierra-boda form textarea{font-weight:400}
+#tierra-boda form input::placeholder,#tierra-boda form textarea::placeholder{color:#767676;opacity:1;font-weight:400}
+#tierra-boda form select:has(option:first-child:checked){color:#767676}
+#tierra-boda form select option{color:var(--ink)}
+#tierra-boda form .field-note{font-weight:400}
+/* Atribuciones completas y accesibles, con menos peso visual en el pie. */
+#tierra-boda .map-attribution,#tierra-boda .image-attribution{font-size:10px;line-height:1.55;color:#767676;padding-bottom:5px}
+#tierra-boda .image-attribution{padding-bottom:22px}
+#tierra-boda .map-attribution a,#tierra-boda .image-attribution a{color:inherit;text-decoration-color:#b8b8b8;text-underline-offset:2px}
+#tierra-boda .map-attribution a:hover,#tierra-boda .image-attribution a:hover{color:var(--ink);text-decoration-color:currentColor}
+@media(max-width:700px){html[data-paleta] #tierra-boda{--stripe-width:12px}}
