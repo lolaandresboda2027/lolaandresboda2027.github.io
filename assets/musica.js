@@ -19,11 +19,11 @@
     toggle.disabled = true;
     status.textContent = 'Preparando la música…';
     try { await audio.play(); }
-    catch { state(false, 'Puedes escucharla con el enlace de Spotify.'); }
+    catch { state(false, 'No se ha podido cargar la música. Inténtalo de nuevo.'); }
     finally { starting = false; toggle.disabled = false; }
   });
   audio.addEventListener('playing', () => state(true, 'Sonando · fragmento de Spotify'));
   audio.addEventListener('pause', () => { if (!audio.ended) state(false, 'En pausa.'); });
   audio.addEventListener('ended', () => state(false, '¿Otra vez? · Fragmento de Spotify'));
-  audio.addEventListener('error', () => { starting = false; toggle.disabled = false; state(false, 'Puedes escucharla con el enlace de Spotify.'); });
+  audio.addEventListener('error', () => { starting = false; toggle.disabled = false; state(false, 'No se ha podido cargar la música. Inténtalo de nuevo.'); });
 })();
