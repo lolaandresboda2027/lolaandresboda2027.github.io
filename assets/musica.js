@@ -9,7 +9,7 @@
   function state(playing, message) {
     toggle.setAttribute('aria-pressed', String(playing));
     label.textContent = playing ? 'Pausar' : 'Escuchar';
-    toggle.setAttribute('aria-label', playing ? 'Pausar La, la, la de Massiel' : 'Escuchar La, la, la de Massiel');
+    toggle.setAttribute('aria-label', playing ? 'Pausar Bonito, Bonito de Thiago Navarro Music' : 'Escuchar Bonito, Bonito de Thiago Navarro Music');
     status.textContent = message;
   }
   toggle.addEventListener('click', async () => {
@@ -22,7 +22,7 @@
     catch { state(false, 'Puedes escucharla con el enlace de Spotify.'); }
     finally { starting = false; toggle.disabled = false; }
   });
-  audio.addEventListener('playing', () => state(true, 'Sonando · fragmento de prueba'));
+  audio.addEventListener('playing', () => state(true, 'Sonando · fragmento de Spotify'));
   audio.addEventListener('pause', () => { if (!audio.ended) state(false, 'En pausa.'); });
   audio.addEventListener('ended', () => state(false, '¿Otra vez? · Fragmento de Spotify'));
   audio.addEventListener('error', () => { starting = false; toggle.disabled = false; state(false, 'Puedes escucharla con el enlace de Spotify.'); });
